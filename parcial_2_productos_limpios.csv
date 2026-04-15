@@ -1,0 +1,9 @@
+id_producto,nombre,precio,categoria,stock,id_proveedor,costo_unitario
+1,Café Expreso,2500.0,Bebidas,50,1,1200.0
+2,Sandwich Jamon,8000.0,Comidas,30,2,4000.0
+3,Jugo Naranja,4500.0,Bebidas,0,1,2000.0
+4,Sin Nombre,3000.0,Bebidas,20,3,1500.0
+5,Brownie Chocolate,3571.4285714285716,Postres,15,2,1800.0
+6,Agua Botella,1500.0,Sin Categoría,100,3,800.0
+7,Té Verde,2000.0,Bebidas,40,1,1000.0
+8,Empanada Pollo,3500.0,Comidas,25,2,1800.0

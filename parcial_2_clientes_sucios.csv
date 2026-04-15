@@ -1,0 +1,7 @@
+id_cliente,cliente_info,telefono,email,fecha_nacimiento,edad
+1,Ana García|Estudiante,3001234567,ana@unisabana.edu.co,2000-05-15,24
+2,PEDRO LOPEZ|Profesor,,pedro@unisabana.edu.co,1985-03-22,39
+3,maria torres|Estudiante,3019876543,,2001-11-08,23
+4,,3025554433,carlos@unisabana.edu.co,1999-07-30,25
+5,LUIS MENDEZ|Administrativo,,luis@unisabana.edu.co,1978-01-12,46
+6,sofia ruiz|Estudiante,3037778899,sofia@unisabana.edu.co,2002-09-25,22

@@ -1,0 +1,7 @@
+id_cliente,nombre,tipo_cliente,telefono,email,fecha_nacimiento
+1,Ana García,Estudiante,3001234567.0,ana@unisabana.edu.co,2000-05-15
+2,Pedro Lopez,Profesor,No Registra,pedro@unisabana.edu.co,1985-03-22
+3,Maria Torres,Estudiante,3019876543.0,No Registra,2001-11-08
+4,Sin Nombre,Sin Tipo,3025554433.0,carlos@unisabana.edu.co,1999-07-30
+5,Luis Mendez,Administrativo,No Registra,luis@unisabana.edu.co,1978-01-12
+6,Sofia Ruiz,Estudiante,3037778899.0,sofia@unisabana.edu.co,2002-09-25

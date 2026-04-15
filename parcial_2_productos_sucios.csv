@@ -1,0 +1,9 @@
+id_producto,nombre,precio,categoria,stock,id_proveedor,costo_unitario,ganancia
+1,café expreso,$2500,bebidas,50.0,1,$1200,1300.0
+2,SANDWICH JAMON,$8000,comidas,30.0,2,$4000,4000.0
+3,Jugo naranja,$4.500,BEBIDAS,,1,$2000,2500.0
+4,,$3000,bebidas,20.0,3,$1500,1500.0
+5,brownie chocolate,,postres,15.0,2,$1800,
+6,AGUA BOTELLA,$1500,,100.0,3,$800,700.0
+7,té verde,$2000,bebidas,40.0,1,$1000,1000.0
+8,empanada pollo,$3500,comidas,25.0,2,$1800,1700.0

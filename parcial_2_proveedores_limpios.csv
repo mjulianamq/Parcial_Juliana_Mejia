@@ -1,0 +1,4 @@
+id_proveedor,nombre,nombre_contacto,telefono_contacto,ciudad,telefono,email,nit
+1,Café Express Ltda,Juan Pérez,3101112233,Bogotá,6011234567.0,cafe@express.com,900123456-1
+2,Delicias Del Campo,Maria Gomez,3202223344,Medellín,No Registra,delicias@campo.com,800987654-2
+3,Distribuidora Agua Pura,No Registra,No Registra,Cali,6023456789.0,No Registra,700111222-3
